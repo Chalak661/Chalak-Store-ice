@@ -1,0 +1,32 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Chalak Store Pro</string>
+    <string name="app_title">چالاک ستۆر پرۆ</string>
+    <string name="app_subtitle">سیستەمی کۆگا و فرۆشگا</string>
+
+    <string name="home">سەرەکی</string>
+    <string name="sales">فرۆشتن</string>
+    <string name="purchases">کڕین</string>
+    <string name="products">بەرهەمەکان</string>
+    <string name="warehouse">کۆگا</string>
+    <string name="customers">کڕیاران</string>
+    <string name="payments">پارە و حسابات</string>
+    <string name="reports">ڕاپۆرت و ئامار</string>
+    <string name="notifications">ئاگادارکردنەوە</string>
+    <string name="settings">ڕێکخستن</string>
+    <string name="support">پشتیگیری</string>
+
+    <string name="save">پاشەکەوتکردن</string>
+    <string name="cancel">هەڵوەشاندنەوە</string>
+    <string name="delete">سڕینەوە</string>
+    <string name="edit">دەستکاریکردن</string>
+    <string name="search">گەڕان</string>
+    <string name="add">زیادکردن</string>
+    <string name="back">گەڕانەوە</string>
+
+    <string name="currency">دیناری عێراقی (IQD)</string>
+    <string name="welcome">بەخێربێیت بۆ چالاک ستۆر پرۆ</string>
+
+</resources>
