@@ -1,1 +1,30 @@
 
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main Colors -->
+    <color name="black">#0D0E12</color>
+    <color name="dark">#14151B</color>
+    <color name="card">#1D1E25</color>
+
+    <!-- Gold Colors -->
+    <color name="gold">#E1B44B</color>
+    <color name="light_gold">#F5D282</color>
+    <color name="dark_gold">#966E28</color>
+
+    <!-- Text Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#AFAFB4</color>
+    <color name="light_gray">#DCDCDC</color>
+
+    <!-- Status Colors -->
+    <color name="green">#2EB46E</color>
+    <color name="red">#DC4646</color>
+    <color name="blue">#468CDC</color>
+
+    <!-- Kurdistan Flag Colors -->
+    <color name="kurd_red">#ED1C24</color>
+    <color name="kurd_green">#009646</color>
+    <color name="kurd_yellow">#FFD200</color>
+
+</resources>
