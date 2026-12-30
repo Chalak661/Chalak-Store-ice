@@ -1,0 +1,24 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ChalakStoreTheme" parent="@android:style/Theme.Material.NoActionBar">
+
+        <!-- Main Colors -->
+        <item name="android:colorAccent">#E1B44B</item>
+        <item name="android:windowBackground">#0D0E12</item>
+        <item name="android:navigationBarColor">#0D0E12</item>
+        <item name="android:statusBarColor">#0D0E12</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AFAFB4</item>
+
+        <!-- App Design -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+
+</resources>
