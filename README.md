@@ -1,1 +1,0 @@
-# Chalak-Store-ice
