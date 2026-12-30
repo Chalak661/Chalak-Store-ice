@@ -14,4 +14,14 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
+}
+
+dependencies {
+    implementation("androidx.core:core:1.15.0")
+
+    testImplementation("junit:junit:4.13.2")
 }
