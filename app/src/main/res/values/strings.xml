@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
@@ -14,7 +13,6 @@
     <string name="customers">کڕیاران</string>
     <string name="payments">پارە و حسابات</string>
     <string name="reports">ڕاپۆرت و ئامار</string>
-    <string name="notifications">ئاگادارکردنەوە</string>
     <string name="settings">ڕێکخستن</string>
     <string name="support">پشتیگیری</string>
 
