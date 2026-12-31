@@ -155,9 +155,10 @@ public class MainActivity extends Activity {
     }
 
     private void refreshStatistics() {
-        // ژمارەکان لە کاتی کردنەوەی ئەپ نوێ دەبنەوە.
-        mainLayout.removeViews(2, 1);
-        createStatisticsAtPosition();
+        if (mainLayout.getChildCount() > 2) {
+            mainLayout.removeViewAt(2);
+            createStatisticsAtPosition();
+        }
     }
 
     private void createStatisticsAtPosition() {
@@ -230,11 +231,15 @@ public class MainActivity extends Activity {
 
         card.setOnClickListener(v -> {
             if (title.equals("فرۆشتن")) {
-                Intent intent = new Intent(
+                startActivity(new Intent(
                         MainActivity.this,
                         SalesActivity.class
-                );
-                startActivity(intent);
+                ));
+            } else if (title.equals("کڕین")) {
+                startActivity(new Intent(
+                        MainActivity.this,
+                        PurchaseActivity.class
+                ));
             } else {
                 new AlertDialog.Builder(MainActivity.this)
                         .setTitle(title)
