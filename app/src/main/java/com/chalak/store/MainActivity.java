@@ -3,6 +3,7 @@ package com.chalak.store;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.Intent;
 import android.os.Bundle;
 import android.graphics.Color;
 import android.graphics.Typeface;
@@ -47,6 +48,14 @@ public class MainActivity extends Activity {
         createSectionTitle();
         createMenu();
         createFooter();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (mainLayout != null) {
+            refreshStatistics();
+        }
     }
 
     private GradientDrawable shape(int color, int radius) {
@@ -111,10 +120,14 @@ public class MainActivity extends Activity {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
 
-        row.addView(statCard("٠", "کۆی بەرهەم", GOLD),
+        row.addView(statCard(
+                String.valueOf(StoreData.getProductCount(this)),
+                "کۆی بەرهەم", GOLD),
                 new LinearLayout.LayoutParams(0, 105, 1));
 
-        row.addView(statCard("٠", "فرۆشتن", WHITE),
+        row.addView(statCard(
+                String.valueOf(StoreData.getSalesCount(this)),
+                "فرۆشتن", WHITE),
                 new LinearLayout.LayoutParams(0, 105, 1));
 
         mainLayout.addView(row);
@@ -139,6 +152,29 @@ public class MainActivity extends Activity {
         card.setLayoutParams(params);
 
         return card;
+    }
+
+    private void refreshStatistics() {
+        // ژمارەکان لە کاتی کردنەوەی ئەپ نوێ دەبنەوە.
+        mainLayout.removeViews(2, 1);
+        createStatisticsAtPosition();
+    }
+
+    private void createStatisticsAtPosition() {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+
+        row.addView(statCard(
+                String.valueOf(StoreData.getProductCount(this)),
+                "کۆی بەرهەم", GOLD),
+                new LinearLayout.LayoutParams(0, 105, 1));
+
+        row.addView(statCard(
+                String.valueOf(StoreData.getSalesCount(this)),
+                "فرۆشتن", WHITE),
+                new LinearLayout.LayoutParams(0, 105, 1));
+
+        mainLayout.addView(row, 2);
     }
 
     private void createSectionTitle() {
@@ -193,13 +229,19 @@ public class MainActivity extends Activity {
         mainLayout.addView(card, params);
 
         card.setOnClickListener(v -> {
-            new AlertDialog.Builder(this)
-                    .setTitle(title)
-                    .setMessage("بەشی " + title +
-                            " لە هەنگاوی داهاتوودا تەواو دەکرێت.")
-                    .setPositiveButton("باشە",
-                            (dialog, which) -> dialog.dismiss())
-                    .show();
+            if (title.equals("فرۆشتن")) {
+                Intent intent = new Intent(
+                        MainActivity.this,
+                        SalesActivity.class
+                );
+                startActivity(intent);
+            } else {
+                new AlertDialog.Builder(MainActivity.this)
+                        .setTitle(title)
+                        .setMessage("ئەم بەشە هێشتا دروست نەکراوە.")
+                        .setPositiveButton("باشە", null)
+                        .show();
+            }
         });
     }
 
