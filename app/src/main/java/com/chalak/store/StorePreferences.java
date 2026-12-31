@@ -1,3 +1,4 @@
+
 package com.chalak.store;
 
 import android.content.Context;
@@ -8,7 +9,6 @@ public final class StorePreferences {
     private static final String PREFS_NAME = "ChalakStoreSettings";
 
     private static final String KEY_LANGUAGE = "language";
-    private static final String KEY_NOTIFICATIONS = "notifications";
     private static final String KEY_CURRENCY = "currency";
     private static final String KEY_SOUND = "sound";
     private static final String KEY_DARK_MODE = "dark_mode";
@@ -31,16 +31,6 @@ public final class StorePreferences {
 
     public static String getLanguage(Context context) {
         return getPrefs(context).getString(KEY_LANGUAGE, "ku");
-    }
-
-    public static void setNotifications(Context context, boolean enabled) {
-        getPrefs(context).edit()
-                .putBoolean(KEY_NOTIFICATIONS, enabled)
-                .apply();
-    }
-
-    public static boolean areNotificationsEnabled(Context context) {
-        return getPrefs(context).getBoolean(KEY_NOTIFICATIONS, true);
     }
 
     public static void setCurrency(Context context, String currency) {
