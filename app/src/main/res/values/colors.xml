@@ -1,23 +1,19 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <color name="black">#0D0E12</color>
-    <color name="dark">#14151B</color>
-    <color name="card">#1D1E25</color>
+    <color name="white">#FFFFFF</color>
 
     <color name="gold">#E1B44B</color>
-    <color name="light_gold">#F5D282</color>
-    <color name="dark_gold">#966E28</color>
+    <color name="gold_dark">#B8892F</color>
 
-    <color name="white">#FFFFFF</color>
-    <color name="gray">#AFAFB4</color>
-    <color name="light_gray">#DCDCDC</color>
+    <color name="background">#0D0E12</color>
+    <color name="card_background">#1D1E25</color>
 
-    <color name="green">#2EB46E</color>
-    <color name="red">#DC4646</color>
-    <color name="blue">#468CDC</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8B8B8</color>
 
-    <color name="kurd_red">#ED1C24</color>
-    <color name="kurd_green">#009646</color>
-    <color name="kurd_yellow">#FFD200</color>
+    <color name="red">#E53935</color>
+    <color name="green">#43A047</color>
+
 </resources>
