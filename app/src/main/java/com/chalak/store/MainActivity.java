@@ -1,3 +1,4 @@
+
 package com.chalak.store;
 
 import android.app.Activity;
@@ -11,7 +12,6 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 public class MainActivity extends Activity {
 
@@ -111,8 +111,11 @@ public class MainActivity extends Activity {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
 
-        row.addView(statCard("٠", "کۆی بەرهەم", GOLD), new LinearLayout.LayoutParams(0, 105, 1));
-        row.addView(statCard("٠", "فرۆشتن", WHITE), new LinearLayout.LayoutParams(0, 105, 1));
+        row.addView(statCard("٠", "کۆی بەرهەم", GOLD),
+                new LinearLayout.LayoutParams(0, 105, 1));
+
+        row.addView(statCard("٠", "فرۆشتن", WHITE),
+                new LinearLayout.LayoutParams(0, 105, 1));
 
         mainLayout.addView(row);
     }
@@ -152,8 +155,7 @@ public class MainActivity extends Activity {
         addMenuCard("کڕیاران", "٤", "زانیاری و حسابی کڕیاران");
         addMenuCard("پارە و حسابات", "٥", "بەڕێوەبردنی پارە و مامەڵەکان");
         addMenuCard("ڕاپۆرت و ئامار", "٦", "بینینی داهات و خەرجی");
-        addMenuCard("ئاگاداری", "٧", "ئاگادارییەکانی سیستەم");
-        addMenuCard("ڕێکخستن", "٨", "ڕێکخستنی سیستەم");
+        addMenuCard("ڕێکخستن", "٧", "ڕێکخستنی سیستەم");
     }
 
     private void addMenuCard(String title, String number, String description) {
@@ -193,8 +195,10 @@ public class MainActivity extends Activity {
         card.setOnClickListener(v -> {
             new AlertDialog.Builder(this)
                     .setTitle(title)
-                    .setMessage("بەشی " + title + " لە هەنگاوی داهاتوودا تەواو دەکرێت.")
-                    .setPositiveButton("باشە", (dialog, which) -> dialog.dismiss())
+                    .setMessage("بەشی " + title +
+                            " لە هەنگاوی داهاتوودا تەواو دەکرێت.")
+                    .setPositiveButton("باشە",
+                            (dialog, which) -> dialog.dismiss())
                     .show();
         });
     }
