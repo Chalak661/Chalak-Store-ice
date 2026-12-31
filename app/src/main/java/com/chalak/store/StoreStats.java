@@ -1,3 +1,4 @@
+
 package com.chalak.store;
 
 import android.content.Context;
@@ -7,8 +8,6 @@ import android.view.Gravity;
 import android.widget.GridLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-
-import org.json.JSONArray;
 
 public final class StoreStats {
 
@@ -23,16 +22,16 @@ public final class StoreStats {
         grid.setUseDefaultMargins(false);
 
         addStat(context, grid, "📦", "بەرهەمەکان",
-                String.valueOf(StoreData.getProducts().length()), Colors.BLUE);
+                String.valueOf(StoreData.getProducts(context).length()), Colors.BLUE);
 
         addStat(context, grid, "🛒", "فرۆشتنەکان",
-                String.valueOf(StoreData.getSales().length()), Colors.GREEN);
+                String.valueOf(StoreData.getSales(context).length()), Colors.GREEN);
 
         addStat(context, grid, "📥", "کڕینەکان",
-                String.valueOf(StoreData.getPurchases().length()), Colors.GOLD);
+                String.valueOf(StoreData.getPurchases(context).length()), Colors.GOLD);
 
         addStat(context, grid, "👥", "کڕیاران",
-                String.valueOf(StoreData.getCustomers().length()), Colors.LIGHT_GOLD);
+                String.valueOf(StoreData.getCustomers(context).length()), Colors.LIGHT_GOLD);
 
         return grid;
     }
@@ -50,7 +49,7 @@ public final class StoreStats {
         card.setOrientation(LinearLayout.VERTICAL);
         card.setGravity(Gravity.CENTER);
         card.setPadding(12, 18, 12, 18);
-        card.setLayoutDirection(LinearLayout.RTL);
+        card.setLayoutDirection(LinearLayout.LAYOUT_DIRECTION_RTL);
 
         GradientDrawable background = new GradientDrawable();
         background.setColor(Colors.CARD);
