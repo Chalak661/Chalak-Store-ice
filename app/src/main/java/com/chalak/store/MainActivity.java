@@ -1,4 +1,3 @@
-
 package com.chalak.store;
 
 import android.app.Activity;
@@ -140,16 +139,8 @@ public class MainActivity extends Activity {
         card.setBackground(shape(CARD, 18));
         card.setPadding(8, 10, 8, 10);
 
-        TextView n = text(number, 27, color);
-        TextView t = text(title, 14, WHITE);
-
-        card.addView(n);
-        card.addView(t);
-
-        LinearLayout.LayoutParams params =
-                new LinearLayout.LayoutParams(-1, -1);
-        params.setMargins(5, 5, 5, 5);
-        card.setLayoutParams(params);
+        card.addView(text(number, 27, color));
+        card.addView(text(title, 14, WHITE));
 
         return card;
     }
@@ -232,13 +223,15 @@ public class MainActivity extends Activity {
         card.setOnClickListener(v -> {
             if (title.equals("فرۆشتن")) {
                 startActivity(new Intent(
-                        MainActivity.this,
-                        SalesActivity.class
+                        MainActivity.this, SalesActivity.class
                 ));
             } else if (title.equals("کڕین")) {
                 startActivity(new Intent(
-                        MainActivity.this,
-                        PurchaseActivity.class
+                        MainActivity.this, PurchaseActivity.class
+                ));
+            } else if (title.equals("کۆگا و بەرهەمەکان")) {
+                startActivity(new Intent(
+                        MainActivity.this, ProductsActivity.class
                 ));
             } else {
                 new AlertDialog.Builder(MainActivity.this)
